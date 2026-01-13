@@ -7,3 +7,6 @@ sum = a + b
 
 print("Addition =", sum)
 
+
+sub = a-b
+print ("Substraction = " sub)
